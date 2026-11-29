@@ -6,7 +6,7 @@ import os
 import json
 from typing import List, Dict, Any
 
-GEMINI_API_KEY = os.system.get("GEMINI_API_KEY", "")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
 def generate_hybrid_insights(symptoms: str, top_predictions: List[Dict[str, Any]]) -> Dict[str, Any]:
     cond_summary = ", ".join([f"{p['condition']} ({p['confidence_percentage']})" for p in top_predictions])
