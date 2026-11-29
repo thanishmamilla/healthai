@@ -49,7 +49,11 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
         content={"detail": "Please enter at least one symptom"}
     )
 
+@app.get("/api/health")
+def health_check():
+    return {"status": "healthy", "service": "HealthTrack AI"}
 
+    
 @app.post("/api/predict",response_model=PredictionResponse)
 def predict_conditions(payload : SymptomRequest):
     """
