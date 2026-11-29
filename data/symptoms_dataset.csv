@@ -1,0 +1,1051 @@
+symptoms,condition
+"weakness, mild cough, runny nose, low-grade fever, painful swallowing",Strep Throat
+"chest rattle, throat irritation, fatigue",Bronchitis
+"itchy roof of mouth, throat irritation, sore throat, runny nose, mild cough",Allergic Rhinitis
+"chills, fatigue, swollen lymph nodes",Strep Throat
+"fever, dry cough, cough, nasal congestion",Common Cold
+"throat irritation, cough, mild cough",Allergic Rhinitis
+"cough, runny nose, mild fever, chest pressure",COVID-19
+"itchy watery eyes, sore throat, throat irritation",Allergic Rhinitis
+"cough, shivering chills, chills, dull headache, dizziness",Influenza (Flu)
+"mild cough, sore throat",Asthma Flare
+"stomach cramps, chills, fatigue, dehydration, low-grade fever",Gastroenteritis
+"cough, cough with phlegm, weakness, runny nose",Bronchitis
+"loss of taste, fever, neck discomfort",COVID-19
+"throat irritation, runny nose, clear nasal drainage",Allergic Rhinitis
+"runny nose, clear nasal drainage, cough",Allergic Rhinitis
+"sudden intense stomach spasms, mild stomach discomfort, mild fever, fatigue",Food Poisoning
+"heartburn after eating, stomach cramps, cough",GERD (Acid Reflux)
+"mild cough, sore throat, throat irritation",Allergic Rhinitis
+"severe throbbing occipital pain, fatigue, dizziness",Hypertension Crisis
+"fever, low-grade fever, dry cough",Bronchitis
+"sound sensitivity, nausea, dull headache, loss of appetite, headache",Migraine
+"weakness, chills, headache, neck discomfort",Hypertension Crisis
+"projectile vomiting, stomach cramps, fever, low-grade fever",Food Poisoning
+"chills, frequent urge to pee, weakness, fatigue, mild fever",Urinary Tract Infection
+"throat irritation, mild cough, nausea",GERD (Acid Reflux)
+"dry cough, cough, nasal congestion",Common Cold
+"chills, temple pressure, fever, low-grade fever",Tension Headache
+"chills, runny nose, dizziness, cough",Influenza (Flu)
+"neck discomfort, scalp tenderness, chills",Tension Headache
+"throat irritation, shortness of breath, dull headache, low-grade fever, fatigue",COVID-19
+"throat irritation, fever, shortness of breath",COVID-19
+"throat irritation, low-grade fever, runny nose, chills",Strep Throat
+"chills, nausea, abdominal cramps, fever, stomach cramps",Gastroenteritis
+"cloudy urine, weakness, mild fever",Urinary Tract Infection
+"cough, mild cough, mild fever, extreme exhaustion, body aches",Influenza (Flu)
+"wheezing sound, runny nose, cough, throat irritation",Asthma Flare
+"abdominal cramps, body aches, fever",Gastroenteritis
+"mild fever, dull headache, temple pressure, dizziness",Tension Headache
+"frequent explosive diarrhea, loss of appetite, low-grade fever, fatigue, chills",Food Poisoning
+"fatigue, neck discomfort, fever",Tension Headache
+"fatigue, chills, mild fever, weakness",Urinary Tract Infection
+"runny nose, cough, nighttime coughing, sore throat",Asthma Flare
+"mild cough, cough with phlegm, low-grade fever",Bronchitis
+"body aches, weakness, chest rattle, mild cough, chills",Bronchitis
+"cough, dull headache, sore throat, mild cough",Influenza (Flu)
+"mild cough, fatigue",COVID-19
+"dizziness, extreme exhaustion, low-grade fever, body aches",Influenza (Flu)
+"constant sneezing, mild cough, cough, sore throat",Allergic Rhinitis
+"fatigue, low-grade fever, stomach cramps, weakness",Food Poisoning
+"mild fever, dull headache, body aches, fever, unexplained weight loss",Type 2 Diabetes (Early)
+"fever, sudden intense stomach spasms, mild stomach discomfort, fatigue",Food Poisoning
+"mild fever, fever, dull headache, temple pressure, chills",Tension Headache
+"nighttime coughing, cough, runny nose, mild cough",Asthma Flare
+"dull headache, mild fever, weakness, dizziness",Hypertension Crisis
+"mild cough, cough, white spots on throat",Strep Throat
+"chest burning, runny nose, cough",GERD (Acid Reflux)
+"chills, sore throat, stuffy nose, body aches",Common Cold
+"sore throat, body aches, cough, dry cough",COVID-19
+"acid regurgitation, cough, mild stomach discomfort, loss of appetite",GERD (Acid Reflux)
+"fatigue, body aches, excessive thirst",Type 2 Diabetes (Early)
+"dull headache, dizziness, weakness, pounding in ears",Hypertension Crisis
+"sore throat, runny nose, throat irritation",Allergic Rhinitis
+"fever, vomiting, chills, weakness, low-grade fever",Gastroenteritis
+"sore throat, cough, acid regurgitation",GERD (Acid Reflux)
+"weakness, nasal congestion, runny nose, sore throat, cough",Common Cold
+"fatigue, mild fever, chills, severe throbbing occipital pain",Hypertension Crisis
+"weakness, fatigue, chills, deep wheezing",Bronchitis
+"frequent night urination, headache, fever",Type 2 Diabetes (Early)
+"body aches, low-grade fever, chills",Type 2 Diabetes (Early)
+"loss of appetite, watery diarrhea, fatigue",Gastroenteritis
+"throat irritation, chest rattle, fatigue, runny nose",Bronchitis
+"low-grade fever, body aches, fever, fatigue, cloudy urine",Urinary Tract Infection
+"cough, mild cough, sore throat, swollen lymph nodes, chills",Strep Throat
+"mild fever, burning urination, weakness, fever",Urinary Tract Infection
+"nausea, runny nose, sore throat, throat irritation",GERD (Acid Reflux)
+"neck discomfort, temple pressure, fever",Tension Headache
+"headache, body aches, dry itchy skin, fever",Type 2 Diabetes (Early)
+"visual aura, dizziness, mild stomach discomfort",Migraine
+"mild stomach discomfort, fatigue, fever, frequent explosive diarrhea, low-grade fever",Food Poisoning
+"sore throat, dry cough, itchy watery eyes",Allergic Rhinitis
+"dull headache, throat irritation, shivering chills, mild fever",Influenza (Flu)
+"fever, low-grade fever, weakness",Hypertension Crisis
+"fever, low-grade fever, fatigue, dry cough",Strep Throat
+"stomach cramps, headache",Migraine
+"fever, runny nose, low-grade fever, body aches",Strep Throat
+"mild stomach discomfort, nausea, throbbing head pain",Migraine
+"fatigue, dizziness, low-grade fever, unexplained weight loss, fever",Type 2 Diabetes (Early)
+"headache, fever, dull headache, fatigue",Type 2 Diabetes (Early)
+"dull headache, light sensitivity, headache",Migraine
+"fever, high fever, mild fever",Influenza (Flu)
+"sore throat, fatigue",Influenza (Flu)
+"dry cough, mild cough, nighttime coughing, sore throat",Asthma Flare
+"throat irritation, severe body aches, chills, low-grade fever, runny nose",Influenza (Flu)
+"neck discomfort, fatigue, loss of taste, low-grade fever",COVID-19
+"stomach cramps, body aches, watery diarrhea, mild fever, low-grade fever",Gastroenteritis
+"fever, body aches, weakness, cloudy urine",Urinary Tract Infection
+"mild cough, runny nose, wheezing sound, dry cough",Asthma Flare
+"throat irritation, runny nose, sour taste in mouth, stomach cramps",GERD (Acid Reflux)
+"dizziness, loss of appetite, neck discomfort",Migraine
+"sore throat, cough, mild cough, runny nose",Allergic Rhinitis
+"runny nose, nasal congestion, mild cough, dry cough, throat irritation",Common Cold
+"sore throat, chills, sneezing",Common Cold
+"chills, cough, dry cough, body aches",Bronchitis
+"constant sneezing, throat irritation, sore throat",Allergic Rhinitis
+"mild fever, sniffling, chills",Common Cold
+"runny nose, nasal congestion, cough",Common Cold
+"mild stomach discomfort, fever, loss of appetite, chills",Food Poisoning
+"headache, dizziness, fatigue",Influenza (Flu)
+"headache, mild cough, cough",Influenza (Flu)
+"fever, mild fever, loss of appetite, abdominal cramps, fatigue",Gastroenteritis
+"fever, excessive thirst, neck discomfort, fatigue",Type 2 Diabetes (Early)
+"body aches, chills, neck discomfort, excessive thirst",Type 2 Diabetes (Early)
+"weakness, fever",Common Cold
+"headache, dull headache, dizziness, loss of appetite, sound sensitivity",Migraine
+"throat irritation, low-grade fever, dry cough, chills, deep wheezing",Bronchitis
+"chills, weakness, body aches, mild fever, cloudy urine",Urinary Tract Infection
+"neck discomfort, body aches, mild fever, chills",Hypertension Crisis
+"throat irritation, sore throat, dry cough, wheezing sound",Asthma Flare
+"low-grade fever, mild fever, body aches",Urinary Tract Infection
+"projectile vomiting, nausea, body aches",Food Poisoning
+"mild fever, body aches, cough",Strep Throat
+"sore throat, throat irritation",Allergic Rhinitis
+"throat irritation, sore throat, nausea, sour taste in mouth, stomach cramps",GERD (Acid Reflux)
+"weakness, fever, dull headache, chest tightness",Hypertension Crisis
+"throat irritation, dizziness, loss of smell, cough",COVID-19
+"dizziness, fever, excessive thirst, headache, fatigue",Type 2 Diabetes (Early)
+"low-grade fever, dry cough, nasal congestion, mild cough, weakness",Common Cold
+"loss of appetite, dull headache, stomach cramps, throbbing head pain",Migraine
+"nasal congestion, dry cough, low-grade fever",Common Cold
+"weakness, fever, cloudy urine",Urinary Tract Infection
+"loss of appetite, mild stomach discomfort",Migraine
+"chills, extreme exhaustion, fatigue, throat irritation, mild fever",Influenza (Flu)
+"stomach cramps, low-grade fever, fatigue",Food Poisoning
+"dizziness, fever, neck discomfort, weakness",Tension Headache
+"stomach cramps, mild cough, runny nose, acid regurgitation, loss of appetite",GERD (Acid Reflux)
+"throat irritation, mild cough, fatigue, body aches",COVID-19
+"fever, dry itchy skin, headache",Type 2 Diabetes (Early)
+"pelvic pressure, chills, weakness",Urinary Tract Infection
+"chills, mild fever, shivering chills",Influenza (Flu)
+"chills, weakness, cloudy urine, low-grade fever, fatigue",Urinary Tract Infection
+"chills, runny nose, low-grade fever, shortness of breath, body aches",COVID-19
+"stuffy nose, weakness, throat irritation, mild cough",Common Cold
+"stomach cramps, mild stomach discomfort",Migraine
+"sore throat, sneezing, dry cough",Common Cold
+"sudden intense stomach spasms, low-grade fever, mild stomach discomfort",Food Poisoning
+"nasal congestion, weakness, mild fever",Common Cold
+"low-grade fever, abdominal cramps, chills",Gastroenteritis
+"chills, neck discomfort, fatigue",Tension Headache
+"mild fever, sudden intense stomach spasms, weakness, nausea",Food Poisoning
+"fever, dull headache",Hypertension Crisis
+"sore throat, chest burning, stomach cramps, throat irritation",GERD (Acid Reflux)
+"chills, low-grade fever, temple pressure",Tension Headache
+"neck discomfort, body aches, dull headache, scalp tenderness",Tension Headache
+"fever, body aches, low-grade fever, weakness",Type 2 Diabetes (Early)
+"chills, mild fever, temple pressure",Tension Headache
+"pounding in ears, body aches, neck discomfort",Hypertension Crisis
+"vomiting, fever, weakness",Gastroenteritis
+"mild fever, chills, runny nose, mild cough, mucus cough",Bronchitis
+"cough with phlegm, low-grade fever, throat irritation",Bronchitis
+"stomach cramps, nausea, vomiting, weakness, mild fever",Gastroenteritis
+"mild fever, nausea, abdominal cramps, mild stomach discomfort",Gastroenteritis
+"stomach cramps, loss of appetite, heartburn after eating, throat irritation, runny nose",GERD (Acid Reflux)
+"fatigue, sniffling, low-grade fever",Common Cold
+"constant sneezing, throat irritation, runny nose, sore throat",Allergic Rhinitis
+"dull headache, neck discomfort, stomach cramps, headache",Migraine
+"fever, nausea, abdominal cramps, weakness, fatigue",Gastroenteritis
+"fever, body aches",Urinary Tract Infection
+"fatigue, temple pressure, body aches, neck discomfort, weakness",Tension Headache
+"mild fever, low-grade fever, weakness",Gastroenteritis
+"severe throbbing occipital pain, headache, fatigue, dizziness",Hypertension Crisis
+"nausea, weakness, fever, mild fever",Gastroenteritis
+"dizziness, mild fever, low-grade fever, weakness",Tension Headache
+"stomach cramps, mild fever, chills, projectile vomiting",Food Poisoning
+"sore throat, chest burning, throat irritation, mild cough",GERD (Acid Reflux)
+"stomach cramps, sore throat, mild cough, runny nose",GERD (Acid Reflux)
+"throat irritation, sour taste in mouth, loss of appetite, runny nose",GERD (Acid Reflux)
+"fatigue, neck discomfort, low-grade fever",Tension Headache
+"mild stomach discomfort, stomach cramps, fatigue, projectile vomiting, loss of appetite",Food Poisoning
+"chills, fever, stomach cramps, sudden intense stomach spasms",Food Poisoning
+"light sensitivity, mild stomach discomfort, stomach cramps, dull headache",Migraine
+"cough, throat irritation, stomach cramps, sore throat, acid regurgitation",GERD (Acid Reflux)
+"loss of appetite, sore throat, stomach cramps, runny nose",GERD (Acid Reflux)
+"body aches, mucus cough, dry cough",Bronchitis
+"stomach cramps, fatigue, nausea, loss of appetite",Food Poisoning
+"excessive thirst, dull headache, neck discomfort, chills",Type 2 Diabetes (Early)
+"neck discomfort, chills, body aches, dizziness",Tension Headache
+"headache, dull headache",Influenza (Flu)
+"cloudy urine, mild fever, body aches",Urinary Tract Infection
+"sneezing, runny nose, chills, mild cough, fatigue",Common Cold
+"mild cough, chills, headache, dry cough",Influenza (Flu)
+"runny nose, swollen tonsils, mild fever",Strep Throat
+"sneezing, mild cough, sore throat, mild fever",Common Cold
+"dull headache, dizziness, runny nose, extreme exhaustion, dry cough",Influenza (Flu)
+"low-grade fever, sudden intense stomach spasms, stomach cramps",Food Poisoning
+"stuffy nose, body aches, mild cough",Common Cold
+"headache, weakness, scalp tenderness, fatigue",Tension Headache
+"dull headache, fever, mild fever, tight band around head",Tension Headache
+"neck discomfort, stomach cramps, loss of appetite, mild stomach discomfort",Migraine
+"chills, dizziness, dull headache, scalp tenderness, fever",Tension Headache
+"painful swallowing, fever, chills, mild fever, mild cough",Strep Throat
+"dry cough, fever",Strep Throat
+"chills, fever, body aches, projectile vomiting",Food Poisoning
+"neck discomfort, dull headache",Type 2 Diabetes (Early)
+"sore throat, clear nasal drainage, throat irritation",Allergic Rhinitis
+"runny nose, chills, throat irritation, swollen lymph nodes",Strep Throat
+"runny nose, fatigue, mild fever",Bronchitis
+"dehydration, mild fever, weakness, fever, low-grade fever",Gastroenteritis
+"mild cough, itchy roof of mouth, runny nose, sore throat, dry cough",Allergic Rhinitis
+"acid regurgitation, throat irritation, mild cough",GERD (Acid Reflux)
+"throat irritation, weakness, headache, body aches, loss of taste",COVID-19
+"watery diarrhea, low-grade fever, loss of appetite, chills",Gastroenteritis
+"loss of appetite, chills, stomach cramps",Food Poisoning
+"sore throat, cough, constant sneezing",Allergic Rhinitis
+"mild cough, throat irritation, cough, runny nose",Allergic Rhinitis
+"dry cough, heartburn after eating, stomach cramps",GERD (Acid Reflux)
+"chills, fever, low-grade fever, mild cough",Common Cold
+"loss of appetite, mild stomach discomfort, sore throat",GERD (Acid Reflux)
+"runny nose, mild cough, wheezing sound, cough, sore throat",Asthma Flare
+"extreme exhaustion, fatigue, cough",Influenza (Flu)
+"dull headache, chest tightness, dizziness, neck discomfort",Hypertension Crisis
+"mild cough, itchy roof of mouth, runny nose, dry cough",Allergic Rhinitis
+"weakness, mild fever, deep wheezing, fatigue",Bronchitis
+"dry itchy skin, neck discomfort, headache, weakness, dull headache",Type 2 Diabetes (Early)
+"constant sneezing, sore throat, runny nose",Allergic Rhinitis
+"dizziness, mild fever",Tension Headache
+"excessive thirst, neck discomfort, chills, low-grade fever",Type 2 Diabetes (Early)
+"runny nose, dry cough, cough",Asthma Flare
+"throat irritation, dry cough, runny nose, cough",Allergic Rhinitis
+"fever, swollen tonsils, cough, low-grade fever",Strep Throat
+"painful swallowing, dry cough, low-grade fever, runny nose, body aches",Strep Throat
+"headache, mild fever, weakness, temple pressure, dull headache",Tension Headache
+"neck discomfort, dizziness, temple pressure, fever, low-grade fever",Tension Headache
+"body aches, stomach cramps, weakness",Food Poisoning
+"mild fever, sore throat, painful swallowing",Strep Throat
+"dry cough, fatigue, loss of smell",COVID-19
+"sore throat, runny nose",Asthma Flare
+"high fever, dull headache, throat irritation, weakness, dizziness",Influenza (Flu)
+"mild fever, dehydration, stomach cramps, mild stomach discomfort",Gastroenteritis
+"body aches, weakness, mild cough, painful swallowing, sore throat",Strep Throat
+"dry cough, mild cough, wheezing sound, throat irritation, runny nose",Asthma Flare
+"dizziness, dull headache, weakness, low-grade fever",Hypertension Crisis
+"headache, neck discomfort, body aches",Type 2 Diabetes (Early)
+"dry cough, wheezing sound, throat irritation, cough",Asthma Flare
+"mild fever, fever, tight band around head, dizziness, headache",Tension Headache
+"runny nose, dry cough, clear nasal drainage, sore throat, cough",Allergic Rhinitis
+"weakness, body aches, mild fever, burning urination, chills",Urinary Tract Infection
+"mild fever, weakness, tight band around head, chills",Tension Headache
+"weakness, chills, neck discomfort, mild fever",Tension Headache
+"headache, body aches, excessive thirst",Type 2 Diabetes (Early)
+"visual aura, stomach cramps, dull headache",Migraine
+"deep wheezing, cough, throat irritation",Bronchitis
+"low-grade fever, neck discomfort, weakness, chills",Tension Headache
+"cough with phlegm, body aches, fatigue",Bronchitis
+"itchy roof of mouth, runny nose, throat irritation, dry cough",Allergic Rhinitis
+"body aches, mild fever, scalp tenderness",Tension Headache
+"chills, weakness, cloudy urine, fatigue",Urinary Tract Infection
+"fever, dizziness, sore throat, fatigue",Influenza (Flu)
+"mild fever, dizziness, fever, dull headache",Tension Headache
+"fever, fatigue, low-grade fever, mild fever",Urinary Tract Infection
+"dizziness, weakness, scalp tenderness, chills, fatigue",Tension Headache
+"loss of appetite, stomach cramps, acid regurgitation, runny nose, dry cough",GERD (Acid Reflux)
+"loss of appetite, dry cough, cough, mild stomach discomfort, chest burning",GERD (Acid Reflux)
+"low-grade fever, nasal congestion, sore throat, mild cough",Common Cold
+"chills, loss of taste, headache, weakness",COVID-19
+"light sensitivity, nausea, dull headache, loss of appetite",Migraine
+"mild fever, dizziness, low-grade fever, body aches, temple pressure",Tension Headache
+"body aches, cough, cough with phlegm, mild cough",Bronchitis
+"weakness, chest tightness, body aches, low-grade fever",Hypertension Crisis
+"scalp tenderness, fatigue, weakness",Tension Headache
+"nausea, loss of appetite, stomach cramps, mild cough, acid regurgitation",GERD (Acid Reflux)
+"body aches, fever, vomiting",Gastroenteritis
+"low-grade fever, chills, sore throat, throat irritation",Common Cold
+"weakness, mild cough, runny nose, mucus cough, low-grade fever",Bronchitis
+"chills, dizziness, fatigue, fever",Hypertension Crisis
+"visual aura, neck discomfort, loss of appetite, stomach cramps",Migraine
+"sore throat, chest tightness, mild cough, cough, dry cough",Asthma Flare
+"fatigue, low-grade fever, mild fever",Urinary Tract Infection
+"dull headache, nausea, sound sensitivity, loss of appetite",Migraine
+"headache, neck discomfort, loss of appetite",Migraine
+"sore throat, clear nasal drainage, dry cough",Allergic Rhinitis
+"fever, loss of appetite, dehydration",Gastroenteritis
+"cough, sore throat, dry cough",Allergic Rhinitis
+"nausea, throat irritation, acid regurgitation",GERD (Acid Reflux)
+"headache, frequent night urination, weakness, fatigue",Type 2 Diabetes (Early)
+"nausea, headache",Migraine
+"sour taste in mouth, loss of appetite, dry cough, mild stomach discomfort, throat irritation",GERD (Acid Reflux)
+"dry cough, mild fever, throat irritation",Strep Throat
+"mild fever, low-grade fever, severe body aches, fever",Influenza (Flu)
+"mild cough, dry cough, high fever, throat irritation, chills",Influenza (Flu)
+"cough, stuffy nose, fatigue",Common Cold
+"chills, cough, cough with phlegm, throat irritation",Bronchitis
+"dizziness, stomach cramps",Migraine
+"mild fever, body aches",COVID-19
+"body aches, low-grade fever, fever",Urinary Tract Infection
+"nausea, heartburn after eating, throat irritation, mild cough, sore throat",GERD (Acid Reflux)
+"white spots on throat, throat irritation, body aches, cough, sore throat",Strep Throat
+"sore throat, low-grade fever, extreme exhaustion, weakness, fever",Influenza (Flu)
+"low-grade fever, body aches, chills, cough",Influenza (Flu)
+"mild fever, projectile vomiting, low-grade fever",Food Poisoning
+"fever, shivering chills, dizziness, dull headache, headache",Influenza (Flu)
+"mild fever, fatigue, low-grade fever, vomiting, weakness",Gastroenteritis
+"cough, throat irritation, dry cough",Allergic Rhinitis
+"throat irritation, heartburn after eating, loss of appetite",GERD (Acid Reflux)
+"nausea, sore throat, runny nose, dry cough, heartburn after eating",GERD (Acid Reflux)
+"nausea, mild stomach discomfort, mild fever, weakness",Gastroenteritis
+"body aches, headache, pounding in ears",Hypertension Crisis
+"scalp tenderness, dizziness, neck discomfort, dull headache, weakness",Tension Headache
+"fever, low-grade fever, mild cough, mild fever, sneezing",Common Cold
+"itchy watery eyes, throat irritation, runny nose",Allergic Rhinitis
+"high fever, body aches, headache",Influenza (Flu)
+"runny nose, severe body aches, dry cough, fever, cough",Influenza (Flu)
+"fever, pelvic pressure, low-grade fever, weakness",Urinary Tract Infection
+"low-grade fever, chills, burning urination",Urinary Tract Infection
+"runny nose, throat irritation, dry cough",Allergic Rhinitis
+"dizziness, headache, chills, frequent night urination",Type 2 Diabetes (Early)
+"body aches, scalp tenderness, weakness",Tension Headache
+"headache, visual aura, nausea, loss of appetite",Migraine
+"body aches, chills, weakness, watery diarrhea, mild fever",Gastroenteritis
+"dry cough, mild cough, throat irritation, cough",Allergic Rhinitis
+"chills, cough, body aches, swollen tonsils, low-grade fever",Strep Throat
+"fever, body aches, stomach cramps, mild fever",Gastroenteritis
+"weakness, fatigue, fever, projectile vomiting",Food Poisoning
+"fever, mild fever, weakness",Urinary Tract Infection
+"shivering chills, chills, headache, dry cough",Influenza (Flu)
+"chills, throat irritation, cough, chest rattle, body aches",Bronchitis
+"loss of appetite, neck discomfort",Migraine
+"mild fever, swollen lymph nodes, fatigue, runny nose",Strep Throat
+"runny nose, dry cough, gasping for air",Asthma Flare
+"wheezing sound, runny nose, sore throat",Asthma Flare
+"fatigue, dry cough, body aches, mild cough",Common Cold
+"fever, weakness, chills",Hypertension Crisis
+"fever, throat irritation, loss of smell, fatigue, cough",COVID-19
+"dry cough, deep wheezing, low-grade fever, cough",Bronchitis
+"sore throat, extreme exhaustion, headache, runny nose",Influenza (Flu)
+"runny nose, mild cough, dry cough, sore throat",Allergic Rhinitis
+"fatigue, mild stomach discomfort, nausea, loss of appetite",Gastroenteritis
+"fever, body aches, sore throat, fatigue, cough with phlegm",Bronchitis
+"nausea, visual aura, mild stomach discomfort, loss of appetite, neck discomfort",Migraine
+"dry cough, runny nose, weakness",Strep Throat
+"dizziness, throbbing head pain, loss of appetite",Migraine
+"mild fever, fatigue, chills",Urinary Tract Infection
+"stomach cramps, vomiting, fever, body aches, nausea",Gastroenteritis
+"nausea, watery diarrhea, body aches, low-grade fever",Gastroenteritis
+"neck discomfort, dizziness, headache, mild stomach discomfort",Migraine
+"frequent night urination, headache, dull headache",Type 2 Diabetes (Early)
+"weakness, chills, mild fever, sore throat, swollen tonsils",Strep Throat
+"dizziness, pounding in ears, fever",Hypertension Crisis
+"runny nose, body aches, mild cough, neck discomfort, shortness of breath",COVID-19
+"fatigue, fever, mild stomach discomfort",Food Poisoning
+"cough, itchy watery eyes, sore throat, runny nose",Allergic Rhinitis
+"sore throat, itchy roof of mouth, mild cough, dry cough",Allergic Rhinitis
+"nausea, loss of appetite, dehydration",Gastroenteritis
+"fatigue, cough with phlegm, weakness, low-grade fever, mild cough",Bronchitis
+"cough, dry cough, sore throat, clear nasal drainage",Allergic Rhinitis
+"mucus cough, low-grade fever, throat irritation",Bronchitis
+"fever, throat irritation",Common Cold
+"chest pressure, sore throat, weakness",COVID-19
+"fever, white spots on throat, cough, body aches, dry cough",Strep Throat
+"nausea, throat irritation, sour taste in mouth, mild stomach discomfort",GERD (Acid Reflux)
+"headache, nausea, visual aura, mild stomach discomfort",Migraine
+"fatigue, scalp tenderness, neck discomfort, body aches",Tension Headache
+"chest rattle, body aches, runny nose",Bronchitis
+"chills, weakness",Urinary Tract Infection
+"headache, chest tightness, chills, low-grade fever, weakness",Hypertension Crisis
+"nausea, chest burning, mild stomach discomfort, cough",GERD (Acid Reflux)
+"nausea, fever, projectile vomiting",Food Poisoning
+"chest tightness, runny nose, mild cough, cough",Asthma Flare
+"mild stomach discomfort, low-grade fever, body aches, projectile vomiting, fatigue",Food Poisoning
+"burning urination, fatigue, body aches",Urinary Tract Infection
+"low-grade fever, abdominal cramps, fatigue",Gastroenteritis
+"sour taste in mouth, nausea, throat irritation, stomach cramps",GERD (Acid Reflux)
+"dry cough, cough, loss of appetite, sour taste in mouth, sore throat",GERD (Acid Reflux)
+"wheezing sound, throat irritation, cough, mild cough",Asthma Flare
+"dizziness, dry itchy skin, low-grade fever, neck discomfort",Type 2 Diabetes (Early)
+"headache, loss of taste, runny nose, dry cough",COVID-19
+"nausea, loss of appetite, sound sensitivity",Migraine
+"loss of appetite, body aches, fever",Gastroenteritis
+"chills, frequent urge to pee, body aches",Urinary Tract Infection
+"sound sensitivity, headache, neck discomfort, loss of appetite",Migraine
+"weakness, body aches, mild fever, fever",Urinary Tract Infection
+"neck discomfort, sore throat, weakness, chills",Influenza (Flu)
+"dry cough, chest pressure, body aches",COVID-19
+"headache, tight band around head, fatigue, dizziness, dull headache",Tension Headache
+"dry cough, cough, mild cough, sore throat",Allergic Rhinitis
+"loss of appetite, vomiting, stomach cramps, mild fever, chills",Gastroenteritis
+"watery diarrhea, body aches, fever",Gastroenteritis
+"fever, headache, mild fever, low-grade fever",Hypertension Crisis
+"body aches, chills",Common Cold
+"vomiting, body aches, nausea, loss of appetite, mild fever",Gastroenteritis
+"weakness, body aches, shivering chills, mild cough, chills",Influenza (Flu)
+"mild cough, cough, nausea, sore throat, sour taste in mouth",GERD (Acid Reflux)
+"dull headache, dizziness, scalp tenderness",Tension Headache
+"mild fever, fever, vomiting, mild stomach discomfort, body aches",Gastroenteritis
+"chills, body aches, weakness, dry cough",Bronchitis
+"loss of appetite, fever",Gastroenteritis
+"dull headache, weakness, chest tightness",Hypertension Crisis
+"body aches, pelvic pressure, chills, mild fever",Urinary Tract Infection
+"weakness, throat irritation, sore throat, dry cough, sneezing",Common Cold
+"frequent urge to pee, mild fever, low-grade fever, fever",Urinary Tract Infection
+"swollen tonsils, throat irritation, chills, fatigue",Strep Throat
+"neck discomfort, tight band around head, fatigue, fever",Tension Headache
+"mild cough, dry cough, wheezing sound",Asthma Flare
+"runny nose, acid regurgitation, throat irritation, nausea",GERD (Acid Reflux)
+"fatigue, white spots on throat, cough, weakness, runny nose",Strep Throat
+"fever, excessive thirst, headache, mild fever, dizziness",Type 2 Diabetes (Early)
+"fatigue, projectile vomiting, low-grade fever, chills, mild fever",Food Poisoning
+"dry cough, runny nose, mild cough, gasping for air",Asthma Flare
+"mild cough, neck discomfort, weakness, mild fever",COVID-19
+"dull headache, extreme exhaustion, throat irritation, headache, mild fever",Influenza (Flu)
+"low-grade fever, body aches, weakness, mucus cough",Bronchitis
+"chills, fever, body aches, watery diarrhea",Gastroenteritis
+"loss of appetite, cough, runny nose, stomach cramps",GERD (Acid Reflux)
+"mild fever, unexplained weight loss, fever",Type 2 Diabetes (Early)
+"fatigue, fever, shivering chills",Influenza (Flu)
+"nausea, mild fever, frequent explosive diarrhea",Food Poisoning
+"sore throat, loss of taste, fatigue, runny nose",COVID-19
+"dry cough, mild cough",Strep Throat
+"sound sensitivity, headache, neck discomfort, mild stomach discomfort",Migraine
+"wheezing sound, runny nose, sore throat, mild cough",Asthma Flare
+"dry itchy skin, weakness, mild fever, body aches, neck discomfort",Type 2 Diabetes (Early)
+"fever, sniffling, sore throat",Common Cold
+"weakness, fatigue, low-grade fever, neck discomfort",Tension Headache
+"chills, throat irritation, dry cough",Influenza (Flu)
+"weakness, scalp tenderness, chills, neck discomfort",Tension Headache
+"dry cough, runny nose, mild cough",Asthma Flare
+"mild fever, chills, low-grade fever, weakness, temple pressure",Tension Headache
+"throat irritation, dry cough, cough, body aches, loss of smell",COVID-19
+"chills, mild stomach discomfort, fatigue, mild fever",Food Poisoning
+"fever, mild fever, dizziness, excessive thirst, fatigue",Type 2 Diabetes (Early)
+"body aches, fatigue, pounding in ears, weakness",Hypertension Crisis
+"high fever, neck discomfort, mild cough",Influenza (Flu)
+"fever, fatigue, mild stomach discomfort, stomach cramps",Food Poisoning
+"mild cough, cough, throat irritation, gasping for air",Asthma Flare
+"mild cough, shortness of breath, chills",COVID-19
+"chills, sore throat, stuffy nose",Common Cold
+"weakness, fever, mild fever, cough with phlegm",Bronchitis
+"dull headache, fatigue, dizziness, cough, loss of smell",COVID-19
+"dizziness, body aches, fever, pounding in ears",Hypertension Crisis
+"pelvic pressure, weakness, fever, fatigue",Urinary Tract Infection
+"dry cough, sore throat, cough, constant sneezing",Allergic Rhinitis
+"mild stomach discomfort, body aches, nausea, sudden intense stomach spasms, low-grade fever",Food Poisoning
+"throat irritation, weakness, sore throat, loss of smell",COVID-19
+"fatigue, stomach cramps, mild stomach discomfort, loss of appetite",Gastroenteritis
+"fever, dry cough, body aches",COVID-19
+"neck discomfort, shortness of breath, dry cough, fatigue",COVID-19
+"sore throat, sneezing, body aches",Common Cold
+"fatigue, burning urination, weakness, body aches",Urinary Tract Infection
+"weakness, low-grade fever, dehydration, loss of appetite",Gastroenteritis
+"fatigue, headache, mild fever, dry itchy skin, dizziness",Type 2 Diabetes (Early)
+"fatigue, neck discomfort, low-grade fever, severe throbbing occipital pain",Hypertension Crisis
+"runny nose, dull headache, extreme exhaustion",Influenza (Flu)
+"mild cough, throat irritation, runny nose, nighttime coughing, cough",Asthma Flare
+"low-grade fever, loss of appetite, stomach cramps, mild fever, abdominal cramps",Gastroenteritis
+"nausea, mild stomach discomfort",Migraine
+"weakness, mild fever, dull headache, loss of taste",COVID-19
+"mild fever, neck discomfort, chills",Hypertension Crisis
+"mild stomach discomfort, headache, sound sensitivity, stomach cramps",Migraine
+"neck discomfort, nausea, loss of appetite, stomach cramps",Migraine
+"sound sensitivity, neck discomfort, mild stomach discomfort, dizziness, dull headache",Migraine
+"dry cough, mild cough, cough, throat irritation, gasping for air",Asthma Flare
+"chills, fever, dry cough, weakness",Influenza (Flu)
+"low-grade fever, nausea, frequent explosive diarrhea",Food Poisoning
+"dizziness, mild fever, chest tightness, headache",Hypertension Crisis
+"cough, dry cough, mild cough, nighttime coughing, throat irritation",Asthma Flare
+"cough, throat irritation, dry cough, sore throat, itchy watery eyes",Allergic Rhinitis
+"chest pressure, dull headache, weakness",COVID-19
+"mild cough, throat irritation",Common Cold
+"throat irritation, gasping for air, dry cough, mild cough",Asthma Flare
+"sore throat, dizziness, cough",Influenza (Flu)
+"body aches, deep wheezing, dry cough, mild cough",Bronchitis
+"fever, stuffy nose, body aches, sore throat, dry cough",Common Cold
+"throat irritation, runny nose",Allergic Rhinitis
+"sore throat, mild cough, runny nose, chest tightness, dry cough",Asthma Flare
+"fever, cloudy urine, mild fever",Urinary Tract Infection
+"dry cough, runny nose",Allergic Rhinitis
+"headache, neck discomfort, fatigue",Type 2 Diabetes (Early)
+"sore throat, itchy watery eyes, throat irritation, dry cough, mild cough",Allergic Rhinitis
+"weakness, body aches, sneezing",Common Cold
+"abdominal cramps, stomach cramps, weakness",Gastroenteritis
+"mild fever, mild stomach discomfort, dehydration, low-grade fever, stomach cramps",Gastroenteritis
+"mild fever, stomach cramps, fever, sudden intense stomach spasms, loss of appetite",Food Poisoning
+"mucus cough, fatigue, dry cough, chills",Bronchitis
+"low-grade fever, projectile vomiting, chills, mild fever, stomach cramps",Food Poisoning
+"projectile vomiting, loss of appetite, stomach cramps, mild fever",Food Poisoning
+"body aches, weakness, scalp tenderness, dizziness, chills",Tension Headache
+"nasal congestion, mild cough, runny nose, throat irritation",Common Cold
+"weakness, mild fever, swollen lymph nodes",Strep Throat
+"fatigue, blurred vision, headache",Hypertension Crisis
+"projectile vomiting, mild stomach discomfort, low-grade fever",Food Poisoning
+"throat irritation, body aches, mild cough, dry cough",Bronchitis
+"stomach cramps, chills, mild stomach discomfort",Food Poisoning
+"sound sensitivity, mild stomach discomfort, stomach cramps",Migraine
+"runny nose, sore throat, dry cough, throat irritation, wheezing sound",Asthma Flare
+"dry cough, throat irritation, chest tightness, cough, mild cough",Asthma Flare
+"runny nose, mild cough",Asthma Flare
+"mild cough, itchy roof of mouth, dry cough, throat irritation, runny nose",Allergic Rhinitis
+"cough, fever",Strep Throat
+"nausea, fatigue, low-grade fever, body aches",Gastroenteritis
+"chest pressure, dizziness, neck discomfort, runny nose",COVID-19
+"body aches, sneezing, mild fever, fatigue, throat irritation",Common Cold
+"dry itchy skin, headache, chills, weakness",Type 2 Diabetes (Early)
+"abdominal cramps, low-grade fever, loss of appetite, mild stomach discomfort",Gastroenteritis
+"stomach cramps, cough, mild stomach discomfort, dry cough, sour taste in mouth",GERD (Acid Reflux)
+"loss of appetite, sore throat",GERD (Acid Reflux)
+"runny nose, painful swallowing, cough, dry cough, weakness",Strep Throat
+"dull headache, mild fever",Influenza (Flu)
+"body aches, weakness, nasal congestion",Common Cold
+"mild fever, mild stomach discomfort, fever, low-grade fever",Gastroenteritis
+"stomach cramps, loss of appetite, headache, throbbing head pain",Migraine
+"neck discomfort, dizziness, body aches, mild fever",Tension Headache
+"chills, weakness, mild cough, swollen tonsils",Strep Throat
+"weakness, body aches, cough, swollen lymph nodes",Strep Throat
+"dizziness, unexplained weight loss, fever",Type 2 Diabetes (Early)
+"nausea, neck discomfort, stomach cramps, throbbing head pain, headache",Migraine
+"swollen tonsils, cough, fever",Strep Throat
+"chest rattle, throat irritation, weakness",Bronchitis
+"runny nose, dry cough, heartburn after eating, mild stomach discomfort",GERD (Acid Reflux)
+"mild cough, sour taste in mouth, cough, sore throat",GERD (Acid Reflux)
+"chills, deep wheezing, low-grade fever",Bronchitis
+"mild stomach discomfort, mild fever, sudden intense stomach spasms",Food Poisoning
+"sore throat, constant sneezing, dry cough",Allergic Rhinitis
+"cough, sore throat, white spots on throat, weakness, fatigue",Strep Throat
+"deep wheezing, sore throat, mild cough, dry cough, throat irritation",Bronchitis
+"runny nose, dry cough, throat irritation, mild cough",Asthma Flare
+"mild cough, mild fever, throat irritation",Strep Throat
+"runny nose, fever, fatigue, mild cough",Strep Throat
+"severe body aches, neck discomfort, body aches, chills",Influenza (Flu)
+"dizziness, frequent night urination, mild fever",Type 2 Diabetes (Early)
+"nausea, dehydration, stomach cramps, fever",Gastroenteritis
+"throat irritation, heartburn after eating, cough, nausea, loss of appetite",GERD (Acid Reflux)
+"chills, dizziness, shivering chills, dull headache",Influenza (Flu)
+"body aches, runny nose, low-grade fever, chills, painful swallowing",Strep Throat
+"neck discomfort, runny nose, sore throat",Influenza (Flu)
+"mild fever, loss of appetite",Food Poisoning
+"neck discomfort, chills, dull headache, frequent night urination",Type 2 Diabetes (Early)
+"neck discomfort, dull headache, dizziness, fatigue",Hypertension Crisis
+"body aches, mild fever, fatigue",Bronchitis
+"stuffy nose, low-grade fever, body aches",Common Cold
+"low-grade fever, mild cough, swollen tonsils",Strep Throat
+"stomach cramps, nausea, cough, throat irritation, chest burning",GERD (Acid Reflux)
+"chills, throat irritation",Common Cold
+"chills, headache",COVID-19
+"painful swallowing, runny nose, mild cough, dry cough",Strep Throat
+"chills, neck discomfort, mild fever, fatigue, unexplained weight loss",Type 2 Diabetes (Early)
+"itchy roof of mouth, cough, sore throat",Allergic Rhinitis
+"chills, mild fever, body aches, watery diarrhea, fever",Gastroenteritis
+"fatigue, body aches, frequent night urination, fever, neck discomfort",Type 2 Diabetes (Early)
+"mild fever, weakness, projectile vomiting",Food Poisoning
+"mild fever, chills",Hypertension Crisis
+"dry cough, cough with phlegm, runny nose, cough, weakness",Bronchitis
+"headache, light sensitivity, dizziness",Migraine
+"body aches, temple pressure, low-grade fever, mild fever",Tension Headache
+"fatigue, fever, mild cough",Common Cold
+"low-grade fever, dry cough, sore throat, runny nose",Bronchitis
+"weakness, mild fever, body aches",Tension Headache
+"body aches, chills, weakness, cloudy urine",Urinary Tract Infection
+"dizziness, stomach cramps, throbbing head pain",Migraine
+"weakness, fatigue, throat irritation, chills",COVID-19
+"severe body aches, dry cough, cough, throat irritation",Influenza (Flu)
+"low-grade fever, stomach cramps, vomiting, fatigue, nausea",Gastroenteritis
+"body aches, runny nose, chills",Common Cold
+"dry cough, throat irritation, mild cough",Strep Throat
+"runny nose, nighttime coughing, throat irritation, mild cough",Asthma Flare
+"weakness, excessive thirst, chills, fever",Type 2 Diabetes (Early)
+"cough, dry cough, sore throat, throat irritation, chest tightness",Asthma Flare
+"fatigue, dizziness, chills, scalp tenderness",Tension Headache
+"itchy watery eyes, runny nose, dry cough",Allergic Rhinitis
+"loss of appetite, dry cough, heartburn after eating",GERD (Acid Reflux)
+"dull headache, fatigue, weakness",Hypertension Crisis
+"dizziness, cough, chills, mild fever",COVID-19
+"cough, mild cough, runny nose, sore throat, gasping for air",Asthma Flare
+"mild fever, dizziness, severe body aches",Influenza (Flu)
+"dry cough, sore throat, runny nose, chest burning, throat irritation",GERD (Acid Reflux)
+"fever, chills",Common Cold
+"chills, headache, excessive thirst",Type 2 Diabetes (Early)
+"fatigue, headache",Tension Headache
+"dull headache, severe throbbing occipital pain, dizziness, mild fever, weakness",Hypertension Crisis
+"mild cough, runny nose, clear nasal drainage",Allergic Rhinitis
+"mild cough, shortness of breath, body aches",COVID-19
+"runny nose, high fever, mild cough, cough",Influenza (Flu)
+"cloudy urine, chills, fatigue",Urinary Tract Infection
+"throat irritation, cough, sour taste in mouth",GERD (Acid Reflux)
+"runny nose, cough, throat irritation, itchy roof of mouth, dry cough",Allergic Rhinitis
+"sore throat, mild cough, chills, fatigue",COVID-19
+"stomach cramps, headache, throbbing head pain, loss of appetite, dizziness",Migraine
+"light sensitivity, nausea, mild stomach discomfort",Migraine
+"sore throat, runny nose, dry cough, mild cough, constant sneezing",Allergic Rhinitis
+"mild stomach discomfort, stomach cramps, weakness, abdominal cramps",Gastroenteritis
+"throat irritation, extreme exhaustion, headache",Influenza (Flu)
+"dull headache, mild fever, headache, body aches, chest tightness",Hypertension Crisis
+"fatigue, vomiting, low-grade fever, chills",Gastroenteritis
+"runny nose, loss of appetite, acid regurgitation, mild stomach discomfort",GERD (Acid Reflux)
+"body aches, runny nose, mucus cough, fever, dry cough",Bronchitis
+"fatigue, headache, shivering chills, neck discomfort, cough",Influenza (Flu)
+"mild fever, mild cough, severe body aches, throat irritation",Influenza (Flu)
+"sore throat, runny nose, clear nasal drainage",Allergic Rhinitis
+"stomach cramps, mild fever, frequent explosive diarrhea, weakness",Food Poisoning
+"nasal congestion, weakness, chills, fatigue",Common Cold
+"dry cough, wheezing sound, throat irritation",Asthma Flare
+"loss of appetite, sudden intense stomach spasms, fever",Food Poisoning
+"fever, swollen lymph nodes, mild cough, weakness",Strep Throat
+"nausea, mild stomach discomfort, dull headache, neck discomfort",Migraine
+"mild cough, weakness, cough, sniffling, dry cough",Common Cold
+"neck discomfort, dizziness",Tension Headache
+"dull headache, loss of smell, dry cough, mild cough",COVID-19
+"dizziness, neck discomfort, severe body aches, dull headache",Influenza (Flu)
+"dull headache, body aches",Hypertension Crisis
+"dry cough, throat irritation",Asthma Flare
+"dizziness, neck discomfort, severe throbbing occipital pain, weakness, fatigue",Hypertension Crisis
+"neck discomfort, throbbing head pain, dizziness",Migraine
+"mild cough, cough",Allergic Rhinitis
+"fever, chills, low-grade fever, pelvic pressure",Urinary Tract Infection
+"fever, dizziness, headache, tight band around head, body aches",Tension Headache
+"fever, headache",Tension Headache
+"fever, headache, dull headache, chills",Type 2 Diabetes (Early)
+"fever, mild fever",Tension Headache
+"shortness of breath, body aches, mild fever, fatigue, chills",COVID-19
+"high fever, runny nose, fatigue, mild cough",Influenza (Flu)
+"mild fever, neck discomfort, chest tightness, dull headache",Hypertension Crisis
+"neck discomfort, fever, mild fever, chills, pounding in ears",Hypertension Crisis
+"low-grade fever, sneezing, sore throat, chills",Common Cold
+"chills, throat irritation, runny nose",Strep Throat
+"frequent explosive diarrhea, loss of appetite, fever",Food Poisoning
+"cough, neck discomfort, loss of smell, throat irritation",COVID-19
+"runny nose, cough, mild cough, clear nasal drainage, dry cough",Allergic Rhinitis
+"runny nose, chills",Strep Throat
+"mild fever, body aches, unexplained weight loss",Type 2 Diabetes (Early)
+"neck discomfort, scalp tenderness, weakness, dull headache",Tension Headache
+"runny nose, cough, sneezing, mild cough, low-grade fever",Common Cold
+"chest tightness, headache, chills, low-grade fever, fever",Hypertension Crisis
+"fatigue, dull headache, chills",Hypertension Crisis
+"neck discomfort, fever, weakness",Hypertension Crisis
+"fever, painful swallowing, fatigue",Strep Throat
+"weakness, body aches, nausea, watery diarrhea, loss of appetite",Gastroenteritis
+"mild cough, runny nose, sore throat",Bronchitis
+"runny nose, stuffy nose, mild cough, cough",Common Cold
+"runny nose, neck discomfort",COVID-19
+"light sensitivity, nausea, stomach cramps",Migraine
+"weakness, neck discomfort",Hypertension Crisis
+"throat irritation, cough, runny nose, mild cough, wheezing sound",Asthma Flare
+"chills, fever, weakness, mild fever, dry itchy skin",Type 2 Diabetes (Early)
+"dull headache, dry itchy skin, headache, fever",Type 2 Diabetes (Early)
+"mild cough, dizziness, throat irritation, chest pressure, fatigue",COVID-19
+"mild fever, mild cough, weakness, chest rattle",Bronchitis
+"dull headache, temple pressure, neck discomfort",Tension Headache
+"runny nose, acid regurgitation, dry cough",GERD (Acid Reflux)
+"sore throat, runny nose, dry cough, mild cough, gasping for air",Asthma Flare
+"acid regurgitation, dry cough, stomach cramps, nausea, mild stomach discomfort",GERD (Acid Reflux)
+"fatigue, fever, chills",Urinary Tract Infection
+"chills, sniffling, weakness",Common Cold
+"dizziness, dull headache, chills, fatigue",Influenza (Flu)
+"chills, fatigue, dizziness",Tension Headache
+"neck discomfort, throbbing head pain, nausea",Migraine
+"weakness, low-grade fever",Urinary Tract Infection
+"frequent explosive diarrhea, mild stomach discomfort, chills",Food Poisoning
+"cough, neck discomfort, headache",COVID-19
+"severe body aches, mild cough, body aches, weakness",Influenza (Flu)
+"mild fever, cough, mild cough, fatigue, chest rattle",Bronchitis
+"stomach cramps, runny nose, throat irritation, cough",GERD (Acid Reflux)
+"shortness of breath, neck discomfort, dry cough",COVID-19
+"temple pressure, mild fever, dull headache",Tension Headache
+"cloudy urine, weakness, low-grade fever, chills",Urinary Tract Infection
+"dizziness, blurred vision, fever, fatigue",Hypertension Crisis
+"body aches, mild fever, fatigue, cloudy urine, chills",Urinary Tract Infection
+"cough, mild cough, nighttime coughing, throat irritation",Asthma Flare
+"wheezing sound, mild cough, throat irritation",Asthma Flare
+"stomach cramps, nausea, mild fever, chills",Gastroenteritis
+"cough, weakness, swollen tonsils",Strep Throat
+"throat irritation, body aches, stuffy nose",Common Cold
+"headache, neck discomfort, body aches, dry itchy skin, chills",Type 2 Diabetes (Early)
+"shortness of breath, runny nose, body aches, cough, fatigue",COVID-19
+"weakness, mild fever, cloudy urine, fever, body aches",Urinary Tract Infection
+"shortness of breath, body aches, throat irritation, mild cough, low-grade fever",COVID-19
+"body aches, weakness, sneezing, mild fever, mild cough",Common Cold
+"fatigue, low-grade fever, vomiting, body aches, weakness",Gastroenteritis
+"fatigue, stuffy nose, dry cough, sore throat, fever",Common Cold
+"runny nose, low-grade fever, cough, loss of taste",COVID-19
+"fatigue, headache, chills, low-grade fever",Hypertension Crisis
+"loss of appetite, mild stomach discomfort, body aches, abdominal cramps",Gastroenteritis
+"sore throat, cough, throat irritation, gasping for air",Asthma Flare
+"dry cough, cough, gasping for air",Asthma Flare
+"dry cough, sore throat, itchy roof of mouth, cough, throat irritation",Allergic Rhinitis
+"body aches, fatigue, scalp tenderness, dizziness",Tension Headache
+"body aches, weakness, low-grade fever",Urinary Tract Infection
+"gasping for air, throat irritation, cough",Asthma Flare
+"loss of appetite, mild stomach discomfort, stomach cramps, headache",Migraine
+"fatigue, chills, nasal congestion, sore throat, low-grade fever",Common Cold
+"mild fever, dull headache, dizziness",Hypertension Crisis
+"itchy watery eyes, cough, throat irritation",Allergic Rhinitis
+"stomach cramps, sudden intense stomach spasms, nausea",Food Poisoning
+"runny nose, swollen lymph nodes, dry cough, fever",Strep Throat
+"dull headache, loss of appetite, neck discomfort",Migraine
+"stuffy nose, body aches, runny nose, sore throat",Common Cold
+"throat irritation, mild cough, chest rattle, weakness, chills",Bronchitis
+"stomach cramps, fever",Food Poisoning
+"chills, cough",Strep Throat
+"cough, runny nose, itchy watery eyes",Allergic Rhinitis
+"projectile vomiting, chills, stomach cramps, mild fever, loss of appetite",Food Poisoning
+"body aches, chills, mild fever, mild cough",Bronchitis
+"dry itchy skin, chills, mild fever, headache, dull headache",Type 2 Diabetes (Early)
+"cough, throat irritation, dry cough, nighttime coughing, runny nose",Asthma Flare
+"low-grade fever, body aches, fever, cloudy urine, weakness",Urinary Tract Infection
+"chills, headache, neck discomfort, mild cough",COVID-19
+"mild fever, fatigue, headache, unexplained weight loss",Type 2 Diabetes (Early)
+"weakness, fever, mild fever, neck discomfort, dry itchy skin",Type 2 Diabetes (Early)
+"mild stomach discomfort, watery diarrhea, fever",Gastroenteritis
+"fever, chills, mild fever, weakness, frequent explosive diarrhea",Food Poisoning
+"low-grade fever, dizziness, fever",Hypertension Crisis
+"sore throat, mild stomach discomfort, loss of appetite, sour taste in mouth",GERD (Acid Reflux)
+"loss of taste, dry cough, mild fever, body aches, low-grade fever",COVID-19
+"runny nose, mild cough, low-grade fever, fatigue",Bronchitis
+"chest pressure, cough, sore throat, throat irritation, mild cough",COVID-19
+"throat irritation, sore throat, chest tightness",Asthma Flare
+"runny nose, gasping for air, sore throat",Asthma Flare
+"neck discomfort, dry cough, chest pressure",COVID-19
+"low-grade fever, cloudy urine, body aches, fatigue",Urinary Tract Infection
+"mild cough, sore throat, cough",Asthma Flare
+"pelvic pressure, chills, fever, body aches",Urinary Tract Infection
+"dull headache, throat irritation",Influenza (Flu)
+"loss of appetite, sound sensitivity, headache, nausea, neck discomfort",Migraine
+"fatigue, neck discomfort, chills, headache",Hypertension Crisis
+"extreme exhaustion, weakness, dizziness",Influenza (Flu)
+"itchy watery eyes, cough, dry cough",Allergic Rhinitis
+"fever, low-grade fever",Strep Throat
+"fever, weakness, frequent urge to pee",Urinary Tract Infection
+"heartburn after eating, mild cough, mild stomach discomfort, cough, dry cough",GERD (Acid Reflux)
+"nausea, projectile vomiting, loss of appetite",Food Poisoning
+"runny nose, low-grade fever, cough, fever",Bronchitis
+"dizziness, neck discomfort, fatigue, mild cough",Influenza (Flu)
+"runny nose, fever, weakness, sniffling",Common Cold
+"dizziness, loss of taste, headache, body aches",COVID-19
+"cough, low-grade fever, mild fever, swollen lymph nodes",Strep Throat
+"weakness, fatigue, mild fever, projectile vomiting, stomach cramps",Food Poisoning
+"headache, fatigue, fever, dry cough",COVID-19
+"mucus cough, sore throat, fatigue",Bronchitis
+"dizziness, weakness, chest tightness, body aches",Hypertension Crisis
+"body aches, low-grade fever, mild fever, weakness",Type 2 Diabetes (Early)
+"chills, runny nose, stuffy nose",Common Cold
+"low-grade fever, fever, severe throbbing occipital pain, headache, dull headache",Hypertension Crisis
+"mild cough, sore throat, fatigue, nasal congestion",Common Cold
+"constant sneezing, runny nose, sore throat, mild cough",Allergic Rhinitis
+"body aches, low-grade fever, mild cough, chest rattle",Bronchitis
+"neck discomfort, stomach cramps, visual aura, mild stomach discomfort, headache",Migraine
+"neck discomfort, chills",Tension Headache
+"fever, weakness, unexplained weight loss, mild fever, dull headache",Type 2 Diabetes (Early)
+"nausea, mild stomach discomfort, loss of appetite, runny nose",GERD (Acid Reflux)
+"heartburn after eating, stomach cramps, nausea",GERD (Acid Reflux)
+"gasping for air, mild cough, dry cough",Asthma Flare
+"weakness, fatigue, projectile vomiting",Food Poisoning
+"visual aura, stomach cramps, mild stomach discomfort",Migraine
+"runny nose, mild stomach discomfort, sore throat",GERD (Acid Reflux)
+"scalp tenderness, headache, body aches",Tension Headache
+"chills, weakness, swollen tonsils, throat irritation",Strep Throat
+"loss of taste, sore throat, fever, headache, low-grade fever",COVID-19
+"blurred vision, weakness, mild fever",Hypertension Crisis
+"fever, throat irritation, low-grade fever",Bronchitis
+"low-grade fever, dry itchy skin, fever",Type 2 Diabetes (Early)
+"mild fever, body aches, abdominal cramps",Gastroenteritis
+"fatigue, mild fever, chest tightness, dizziness",Hypertension Crisis
+"throat irritation, runny nose, dry cough, mild cough, clear nasal drainage",Allergic Rhinitis
+"runny nose, gasping for air, dry cough, throat irritation, cough",Asthma Flare
+"chills, loss of taste, dizziness",COVID-19
+"neck discomfort, fatigue",COVID-19
+"weakness, fatigue, body aches, cloudy urine, mild fever",Urinary Tract Infection
+"loss of appetite, low-grade fever, body aches",Food Poisoning
+"fatigue, dull headache, weakness, blurred vision",Hypertension Crisis
+"fever, excessive thirst, fatigue, body aches, chills",Type 2 Diabetes (Early)
+"fatigue, chills, mucus cough",Bronchitis
+"chills, mild fever, dizziness, dull headache, scalp tenderness",Tension Headache
+"runny nose, throat irritation, mild cough, cough, itchy watery eyes",Allergic Rhinitis
+"chills, dull headache, scalp tenderness, weakness, body aches",Tension Headache
+"dizziness, neck discomfort, dry cough, headache",COVID-19
+"high fever, low-grade fever, dizziness, fatigue, chills",Influenza (Flu)
+"dry itchy skin, mild fever, neck discomfort",Type 2 Diabetes (Early)
+"runny nose, dry cough, nausea, mild stomach discomfort, acid regurgitation",GERD (Acid Reflux)
+"throat irritation, cough",COVID-19
+"mild cough, sore throat, nighttime coughing",Asthma Flare
+"low-grade fever, sudden intense stomach spasms, fatigue, mild fever",Food Poisoning
+"mild fever, dry cough, weakness, loss of taste, dull headache",COVID-19
+"mild cough, dry cough, mild stomach discomfort",GERD (Acid Reflux)
+"nausea, visual aura, dizziness",Migraine
+"temple pressure, fatigue, body aches",Tension Headache
+"dull headache, neck discomfort, mild fever",Hypertension Crisis
+"swollen lymph nodes, fatigue, dry cough",Strep Throat
+"neck discomfort, severe body aches, headache",Influenza (Flu)
+"loss of smell, dry cough, throat irritation, chills, dull headache",COVID-19
+"loss of smell, body aches, fatigue",COVID-19
+"mild cough, cough, constant sneezing, throat irritation, sore throat",Allergic Rhinitis
+"mild stomach discomfort, stomach cramps, light sensitivity, dull headache, dizziness",Migraine
+"fatigue, fever, dry cough, cough",Strep Throat
+"body aches, mild fever, fatigue, cloudy urine",Urinary Tract Infection
+"low-grade fever, fever, burning urination, weakness, mild fever",Urinary Tract Infection
+"dizziness, fatigue, chills, unexplained weight loss",Type 2 Diabetes (Early)
+"weakness, frequent urge to pee, chills",Urinary Tract Infection
+"headache, low-grade fever",Type 2 Diabetes (Early)
+"severe body aches, fatigue, body aches",Influenza (Flu)
+"dry cough, chest rattle, sore throat, mild fever, body aches",Bronchitis
+"chills, fatigue",Strep Throat
+"fatigue, weakness, dizziness, chills",Hypertension Crisis
+"body aches, burning urination, mild fever, fatigue, low-grade fever",Urinary Tract Infection
+"sore throat, wheezing sound, mild cough, cough",Asthma Flare
+"loss of appetite, body aches, fever, stomach cramps, frequent explosive diarrhea",Food Poisoning
+"headache, nausea, dizziness, light sensitivity",Migraine
+"chills, dry cough, chest rattle",Bronchitis
+"fever, body aches, frequent explosive diarrhea",Food Poisoning
+"burning urination, body aches, weakness",Urinary Tract Infection
+"severe throbbing occipital pain, dizziness, headache, dull headache",Hypertension Crisis
+"body aches, sudden intense stomach spasms, chills, mild fever",Food Poisoning
+"cough, sour taste in mouth, throat irritation, dry cough, loss of appetite",GERD (Acid Reflux)
+"low-grade fever, neck discomfort, dizziness",Hypertension Crisis
+"fever, chills, mild fever, weakness, cloudy urine",Urinary Tract Infection
+"throat irritation, weakness",Strep Throat
+"loss of appetite, chills",Food Poisoning
+"pelvic pressure, weakness, fatigue, mild fever, body aches",Urinary Tract Infection
+"vomiting, mild stomach discomfort, stomach cramps",Gastroenteritis
+"visual aura, loss of appetite, dizziness, neck discomfort",Migraine
+"pounding in ears, mild fever, fatigue, weakness",Hypertension Crisis
+"throat irritation, dry cough, clear nasal drainage, sore throat, cough",Allergic Rhinitis
+"body aches, loss of appetite, vomiting, mild stomach discomfort, mild fever",Gastroenteritis
+"severe body aches, headache, mild fever",Influenza (Flu)
+"throat irritation, mucus cough, runny nose",Bronchitis
+"stomach cramps, neck discomfort, visual aura, dizziness",Migraine
+"dull headache, weakness",Type 2 Diabetes (Early)
+"stomach cramps, sore throat, mild cough, throat irritation",GERD (Acid Reflux)
+"deep wheezing, dry cough, chills, low-grade fever, cough",Bronchitis
+"white spots on throat, throat irritation, dry cough, mild fever, weakness",Strep Throat
+"fatigue, mild cough, runny nose, cough",Bronchitis
+"chills, blurred vision, low-grade fever, weakness, fatigue",Hypertension Crisis
+"dull headache, nausea, stomach cramps, mild stomach discomfort",Migraine
+"projectile vomiting, chills, fever",Food Poisoning
+"chest tightness, dizziness, chills, dull headache, neck discomfort",Hypertension Crisis
+"low-grade fever, sore throat, chest rattle, throat irritation",Bronchitis
+"tight band around head, mild fever, low-grade fever, weakness",Tension Headache
+"cough, mucus cough, sore throat, mild fever",Bronchitis
+"sore throat, low-grade fever, mild fever, cough, swollen tonsils",Strep Throat
+"dizziness, chills, weakness, body aches",Type 2 Diabetes (Early)
+"runny nose, sore throat, nighttime coughing, mild cough, dry cough",Asthma Flare
+"low-grade fever, sore throat",Strep Throat
+"nausea, neck discomfort, loss of appetite",Migraine
+"sore throat, runny nose, wheezing sound, dry cough, cough",Asthma Flare
+"loss of appetite, cough, heartburn after eating, stomach cramps",GERD (Acid Reflux)
+"mucus cough, chills, weakness, cough, sore throat",Bronchitis
+"scalp tenderness, fatigue, low-grade fever, headache, mild fever",Tension Headache
+"fatigue, low-grade fever, white spots on throat",Strep Throat
+"mild fever, swollen lymph nodes, sore throat",Strep Throat
+"nausea, loss of appetite, light sensitivity, dull headache, stomach cramps",Migraine
+"projectile vomiting, fatigue, mild stomach discomfort, mild fever, fever",Food Poisoning
+"headache, severe throbbing occipital pain, dull headache, body aches, chills",Hypertension Crisis
+"mild cough, throat irritation, runny nose, sore throat",Allergic Rhinitis
+"low-grade fever, body aches, dizziness, fever",Tension Headache
+"nausea, chills, loss of appetite, weakness, watery diarrhea",Gastroenteritis
+"weakness, cough",Bronchitis
+"weakness, nausea",Food Poisoning
+"chills, body aches, burning urination",Urinary Tract Infection
+"mild fever, weakness, frequent explosive diarrhea, mild stomach discomfort",Food Poisoning
+"mild fever, dizziness, chills, low-grade fever",Type 2 Diabetes (Early)
+"chest burning, mild stomach discomfort, mild cough, stomach cramps",GERD (Acid Reflux)
+"dizziness, fatigue, low-grade fever",Type 2 Diabetes (Early)
+"body aches, chest tightness, dizziness",Hypertension Crisis
+"dry cough, low-grade fever",Bronchitis
+"body aches, headache",Type 2 Diabetes (Early)
+"vomiting, weakness, chills, stomach cramps",Gastroenteritis
+"deep wheezing, sore throat, chills, body aches, runny nose",Bronchitis
+"acid regurgitation, runny nose, cough",GERD (Acid Reflux)
+"cloudy urine, fever, low-grade fever",Urinary Tract Infection
+"mild fever, dizziness, neck discomfort, shivering chills",Influenza (Flu)
+"mild stomach discomfort, dull headache, loss of appetite, stomach cramps, visual aura",Migraine
+"mucus cough, body aches, sore throat",Bronchitis
+"fatigue, weakness, headache, unexplained weight loss",Type 2 Diabetes (Early)
+"fatigue, body aches, chills, loss of smell",COVID-19
+"low-grade fever, chills, mild fever, vomiting",Gastroenteritis
+"mild fever, mild cough, nasal congestion",Common Cold
+"fever, dehydration, weakness, low-grade fever",Gastroenteritis
+"loss of smell, dry cough, runny nose, body aches, chills",COVID-19
+"dry cough, fever, fatigue, mild fever",Bronchitis
+"fatigue, dull headache, mild fever, weakness",Type 2 Diabetes (Early)
+"unexplained weight loss, neck discomfort, dizziness",Type 2 Diabetes (Early)
+"dull headache, frequent night urination, dizziness, fatigue, neck discomfort",Type 2 Diabetes (Early)
+"projectile vomiting, chills, mild stomach discomfort, mild fever, low-grade fever",Food Poisoning
+"sore throat, runny nose, cough, mild cough, nighttime coughing",Asthma Flare
+"dull headache, extreme exhaustion, low-grade fever, neck discomfort, chills",Influenza (Flu)
+"chest burning, runny nose, sore throat, nausea",GERD (Acid Reflux)
+"headache, dizziness, nausea, sound sensitivity, neck discomfort",Migraine
+"cough, sore throat",Asthma Flare
+"weakness, dull headache, fatigue, chills",Hypertension Crisis
+"dry cough, nausea, heartburn after eating",GERD (Acid Reflux)
+"chills, cough, low-grade fever, deep wheezing",Bronchitis
+"dry cough, constant sneezing, runny nose",Allergic Rhinitis
+"low-grade fever, stomach cramps, mild fever, dehydration, chills",Gastroenteritis
+"pounding in ears, fatigue, dull headache, dizziness",Hypertension Crisis
+"fever, fatigue, weakness, body aches, frequent night urination",Type 2 Diabetes (Early)
+"dizziness, weakness, dull headache",COVID-19
+"runny nose, throat irritation, painful swallowing, sore throat, low-grade fever",Strep Throat
+"low-grade fever, body aches",Urinary Tract Infection
+"blurred vision, headache, neck discomfort, dull headache",Hypertension Crisis
+"fever, swollen tonsils, sore throat",Strep Throat
+"dry cough, gasping for air, sore throat",Asthma Flare
+"neck discomfort, low-grade fever, dry itchy skin, fever",Type 2 Diabetes (Early)
+"nausea, stomach cramps, dizziness, mild stomach discomfort",Migraine
+"fever, chills, mild cough, nasal congestion",Common Cold
+"mild cough, dry cough, cough, nighttime coughing, sore throat",Asthma Flare
+"body aches, sore throat, cough, chest rattle, chills",Bronchitis
+"frequent night urination, fatigue, low-grade fever, neck discomfort, weakness",Type 2 Diabetes (Early)
+"sore throat, throat irritation, sour taste in mouth",GERD (Acid Reflux)
+"throat irritation, runny nose, chest tightness, cough, mild cough",Asthma Flare
+"chills, nausea, abdominal cramps",Gastroenteritis
+"cough, wheezing sound, sore throat, dry cough",Asthma Flare
+"stomach cramps, chills",Food Poisoning
+"mild fever, mild cough, chills, sore throat",Bronchitis
+"sore throat, shivering chills, body aches, dull headache, dry cough",Influenza (Flu)
+"weakness, body aches, fever, pelvic pressure",Urinary Tract Infection
+"nighttime coughing, cough, throat irritation",Asthma Flare
+"nausea, dry cough, mild cough, loss of appetite",GERD (Acid Reflux)
+"mild cough, swollen tonsils, sore throat",Strep Throat
+"nausea, fatigue",Gastroenteritis
+"chills, sneezing, cough, runny nose",Common Cold
+"throat irritation, fever, mild fever",Common Cold
+"mild fever, frequent urge to pee, fever",Urinary Tract Infection
+"chills, frequent urge to pee, fatigue, fever",Urinary Tract Infection
+"dizziness, dull headache",COVID-19
+"dry cough, dull headache",Influenza (Flu)
+"fever, low-grade fever, chills, sniffling",Common Cold
+"headache, chills, body aches, low-grade fever",Type 2 Diabetes (Early)
+"nausea, neck discomfort, sound sensitivity",Migraine
+"dry cough, throat irritation, mild cough, itchy watery eyes, cough",Allergic Rhinitis
+"chills, mild fever, fatigue, cloudy urine",Urinary Tract Infection
+"weakness, fever, dry cough, swollen lymph nodes",Strep Throat
+"weakness, headache, neck discomfort, scalp tenderness",Tension Headache
+"cough, mild cough, chills, white spots on throat",Strep Throat
+"chest rattle, fever, runny nose, cough",Bronchitis
+"painful swallowing, dry cough, mild cough",Strep Throat
+"sore throat, mild cough, mild stomach discomfort, throat irritation",GERD (Acid Reflux)
+"chills, stomach cramps, weakness, abdominal cramps",Gastroenteritis
+"extreme exhaustion, weakness, sore throat",Influenza (Flu)
+"dry cough, weakness",Common Cold
+"itchy watery eyes, cough, sore throat",Allergic Rhinitis
+"weakness, fatigue, chills",Bronchitis
+"body aches, mild cough, mild fever, throat irritation, severe body aches",Influenza (Flu)
+"projectile vomiting, low-grade fever, nausea, loss of appetite",Food Poisoning
+"mild stomach discomfort, fatigue",Gastroenteritis
+"body aches, frequent urge to pee, mild fever, fatigue",Urinary Tract Infection
+"low-grade fever, body aches, fatigue",Food Poisoning
+"fatigue, mild fever, weakness",Common Cold
+"fatigue, fever",Urinary Tract Infection
+"mild cough, sneezing, dry cough",Common Cold
+"dizziness, low-grade fever, headache, shortness of breath, mild fever",COVID-19
+"chills, stuffy nose, mild fever, body aches, cough",Common Cold
+"stomach cramps, chills, weakness, fever",Gastroenteritis
+"throat irritation, weakness, runny nose, swollen tonsils",Strep Throat
+"weakness, dizziness",COVID-19
+"gasping for air, dry cough, runny nose, sore throat, throat irritation",Asthma Flare
+"headache, loss of appetite, stomach cramps, dizziness",Migraine
+"excessive thirst, dizziness, headache, body aches",Type 2 Diabetes (Early)
+"fatigue, weakness, frequent urge to pee",Urinary Tract Infection
+"throat irritation, mild cough, stuffy nose",Common Cold
+"blurred vision, mild fever, headache, dull headache",Hypertension Crisis
+"scalp tenderness, mild fever, body aches, dizziness, weakness",Tension Headache
+"cough, nighttime coughing, runny nose",Asthma Flare
+"runny nose, gasping for air, throat irritation, dry cough",Asthma Flare
+"dry cough, throat irritation, sore throat",Asthma Flare
+"body aches, chills, headache, dull headache, temple pressure",Tension Headache
+"gasping for air, mild cough, sore throat",Asthma Flare
+"neck discomfort, mild stomach discomfort",Migraine
+"sore throat, throat irritation, nighttime coughing",Asthma Flare
+"itchy roof of mouth, runny nose, cough",Allergic Rhinitis
+"constant sneezing, dry cough, mild cough",Allergic Rhinitis
+"headache, stomach cramps, neck discomfort, nausea, visual aura",Migraine
+"frequent urge to pee, fever, fatigue, mild fever, weakness",Urinary Tract Infection
+"dull headache, headache, fatigue",Hypertension Crisis
+"visual aura, loss of appetite, mild stomach discomfort",Migraine
+"fever, mild stomach discomfort, projectile vomiting, fatigue",Food Poisoning
+"dull headache, mild cough",COVID-19
+"loss of smell, sore throat, mild cough, fever, weakness",COVID-19
+"stomach cramps, abdominal cramps, chills",Gastroenteritis
+"cough, runny nose",Asthma Flare
+"swollen lymph nodes, runny nose, sore throat, dry cough, fever",Strep Throat
+"runny nose, nighttime coughing, mild cough, sore throat",Asthma Flare
+"cough, sore throat, constant sneezing, runny nose, mild cough",Allergic Rhinitis
+"fatigue, burning urination, chills, body aches",Urinary Tract Infection
+"fatigue, chills, low-grade fever",Urinary Tract Infection
+"neck discomfort, mild cough, extreme exhaustion, runny nose, dull headache",Influenza (Flu)
+"dry cough, cough, acid regurgitation, nausea",GERD (Acid Reflux)
+"swollen tonsils, chills, throat irritation",Strep Throat
+"sore throat, sneezing, mild fever",Common Cold
+"fatigue, projectile vomiting, mild stomach discomfort, low-grade fever, fever",Food Poisoning
+"stomach cramps, sudden intense stomach spasms, low-grade fever, mild fever",Food Poisoning
+"acid regurgitation, stomach cramps, runny nose, mild cough",GERD (Acid Reflux)
+"weakness, body aches, chills, frequent night urination",Type 2 Diabetes (Early)
+"mild fever, sore throat, shivering chills, mild cough, runny nose",Influenza (Flu)
+"chills, dizziness, dull headache",COVID-19
+"cough, fatigue",Common Cold
+"low-grade fever, neck discomfort, dull headache, fever",Type 2 Diabetes (Early)
+"body aches, fever, mild fever, fatigue, pelvic pressure",Urinary Tract Infection
+"watery diarrhea, body aches, loss of appetite, weakness, mild fever",Gastroenteritis
+"dry cough, mild cough, itchy watery eyes",Allergic Rhinitis
+"itchy watery eyes, mild cough, throat irritation, cough",Allergic Rhinitis
+"mild fever, fever, stomach cramps",Food Poisoning
+"low-grade fever, fever, painful swallowing",Strep Throat
+"throat irritation, high fever, cough, mild fever, dull headache",Influenza (Flu)
+"scalp tenderness, low-grade fever, chills, fatigue, headache",Tension Headache
+"fever, chest tightness, body aches, headache",Hypertension Crisis
+"mild cough, acid regurgitation, nausea, throat irritation, sore throat",GERD (Acid Reflux)
+"fatigue, dull headache, scalp tenderness",Tension Headache
+"pelvic pressure, body aches, chills, low-grade fever, weakness",Urinary Tract Infection
+"dizziness, headache, neck discomfort, nausea",Migraine
+"fever, runny nose, fatigue",Common Cold
+"scalp tenderness, dull headache, dizziness, chills",Tension Headache
+"runny nose, sour taste in mouth, loss of appetite, cough, nausea",GERD (Acid Reflux)
+"fever, runny nose, weakness, low-grade fever, swollen tonsils",Strep Throat
+"sound sensitivity, dizziness, mild stomach discomfort",Migraine
+"weakness, dull headache, shortness of breath",COVID-19
+"neck discomfort, fever",Hypertension Crisis
+"weakness, low-grade fever, sneezing",Common Cold
+"chills, fever, mucus cough",Bronchitis
+"mild fever, chills, fatigue, pelvic pressure",Urinary Tract Infection
+"runny nose, itchy watery eyes, throat irritation, dry cough, sore throat",Allergic Rhinitis
+"frequent explosive diarrhea, mild fever, weakness",Food Poisoning
+"vomiting, chills, mild fever, fatigue",Gastroenteritis
+"fever, low-grade fever, burning urination",Urinary Tract Infection
+"loss of appetite, mild stomach discomfort, sound sensitivity",Migraine
+"cough, throat irritation, mild stomach discomfort",GERD (Acid Reflux)
+"pounding in ears, fever, chills, dizziness",Hypertension Crisis
+"sour taste in mouth, throat irritation, loss of appetite",GERD (Acid Reflux)
+"weakness, mild fever, nausea",Food Poisoning
+"chest rattle, body aches, fatigue, chills, low-grade fever",Bronchitis
+"chills, dry itchy skin, dizziness, low-grade fever",Type 2 Diabetes (Early)
+"dry cough, headache",COVID-19
+"headache, dizziness, fatigue, low-grade fever",Type 2 Diabetes (Early)
+"mild cough, weakness, runny nose, deep wheezing",Bronchitis
+"nausea, body aches, weakness, vomiting, fatigue",Gastroenteritis
+"runny nose, itchy roof of mouth, throat irritation",Allergic Rhinitis
+"mild fever, dizziness, low-grade fever, pounding in ears",Hypertension Crisis
+"chest tightness, runny nose, mild cough, dry cough, cough",Asthma Flare
+"stomach cramps, headache, nausea, dull headache",Migraine
+"fatigue, sniffling, throat irritation, dry cough, mild fever",Common Cold
+"cough, runny nose, mild cough",Allergic Rhinitis
+"dizziness, stomach cramps, visual aura",Migraine
+"headache, low-grade fever, neck discomfort, dizziness",Type 2 Diabetes (Early)
+"throat irritation, sore throat, mild fever, mild cough",Strep Throat
+"burning urination, mild fever, chills, low-grade fever, fever",Urinary Tract Infection
+"body aches, dull headache, fever, tight band around head, low-grade fever",Tension Headache
+"mild cough, chest tightness, cough, throat irritation",Asthma Flare
+"severe body aches, dry cough, weakness, headache, mild fever",Influenza (Flu)
+"blurred vision, fatigue, fever",Hypertension Crisis
+"severe body aches, body aches, low-grade fever, fatigue",Influenza (Flu)
+"low-grade fever, fever, dull headache, temple pressure",Tension Headache
+"cough, itchy watery eyes, dry cough, sore throat",Allergic Rhinitis
+"high fever, mild cough, body aches",Influenza (Flu)
+"loss of appetite, nausea, fatigue",Food Poisoning
+"fatigue, dizziness, blurred vision, body aches",Hypertension Crisis
