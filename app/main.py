@@ -51,6 +51,19 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
         content={"detail": "Please enter at least one symptom"}
     )
 
+@app.get("/")
+def root():
+    return {
+        "service": "HealthTrack AI - Patient Symptom Checker",
+        "status": "healthy",
+        "endpoints": {
+            "predict": "/api/predict",
+            "save": "/api/save",
+            "history": "/api/saved-results",
+            "docs": "/docs"
+        }
+    }
+
 @app.get("/api/health")
 def health_check():
     return {"status": "healthy", "service": "HealthTrack AI"}

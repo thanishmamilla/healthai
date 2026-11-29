@@ -1,158 +1,155 @@
-# HealthTrack AI - Patient Symptom Checker & Triage
+# HealthTrack AI - Patient Symptom Checker
 
-HealthTrack AI is a patient-facing clinical triage web application that empowers users to input their symptoms in natural language and receive potential health condition suggestions with calibrated confidence scores before consulting a healthcare provider.
+A web application that allows patients to enter their symptoms in plain text and receive potential condition suggestions with confidence scores before visiting a doctor.
 
----
-
-## 📋 Requirement & Acceptance Criteria Coverage
-
-| Requirement | Brief Acceptance Criteria ("How it's checked") | Implementation | Status |
-| :--- | :--- | :--- | :---: |
-| **Input Validation (`Must`)** | *"Given the input form, when the user submits without entering symptoms, then an error message 'Please enter at least one symptom' should be displayed."* | Dual-layer validation (HTML5/React & Pydantic schema) rejects empty or whitespace-only inputs with `'Please enter at least one symptom'`. | ✅ Complete |
-| **Machine Learning Model (`Must`)** | *"Given the model trained on the mock dataset, when a user inputs symptoms, then the application should return a list of potential health conditions with a confidence score."* | Trained on a 15-condition mock clinical dataset using TF-IDF n-grams + Logistic Regression & XGBoost, returning calibrated confidence scores. | ✅ Complete |
-| **Results Display (`Should`)** | *"Given the results page, when the user views the predictions, then the page should display at least three potential conditions with their confidence scores."* | The results view renders at least 3 ranked conditions with percentage badges and animated progress bars. | ✅ Complete |
-| **Save Results (`Should`)** | *"along with an option to save the results"* | Includes interactive **"Save Results"** button (persists to backend history) and **"Download JSON"** export button. | ✅ Complete |
-| **Graceful Error Handling (`Should`)** | *"Given a scenario where the model cannot make predictions, when the user submits symptoms, then an error message 'Unable to predict conditions at this time' should be displayed."* | Out-of-vocabulary and low-confidence detector catches unmatchable or gibberish text and returns `'Unable to predict conditions at this time'`. | ✅ Complete |
-| **Documentation & AI Usage (`Could`)** | *"README file that explains how to run the application, the model training process, examples of input and output, and an AI usage section."* | Comprehensive setup instructions, ML architecture, I/O examples, and explicit AI usage disclosure. | ✅ Complete |
+Built with a **FastAPI** backend, **Next.js** frontend, **Scikit-Learn / XGBoost** for machine learning, and an optional **Google Gemini LLM** hybrid explainer.
 
 ---
 
-## 🛠️ Architecture & Tech Stack
+## What's in this repo
 
-- **Backend:** Python 3.10+, FastAPI, Pydantic v2, Uvicorn
-- **Machine Learning Engine:** Scikit-Learn (TF-IDF Vectorizer + Logistic Regression Baseline), XGBoost (Advanced Gradient Boosted Trees), Joblib
-- **Generative AI Layer:** Google Gemini 1.5 Flash (Dynamic clinical triage insights, doctor question generator, home-care tips)
-- **Frontend:** Next.js (App Router), React, TypeScript, Tailwind CSS, Lucide Icons
-- **Automated Testing:** Pytest, FastAPI TestClient (10 automated unit & integration tests)
+- `app/` - FastAPI backend application (endpoints, Pydantic schemas, prediction service).
+- `data/` - Mock dataset generator (`generate_data.py`) and generated CSV dataset (`symptoms_dataset.csv`).
+- `ml/` - Model training pipelines for both baseline Logistic Regression (`train.py`) and XGBoost (`train_xgboost.py`), plus serialized `.joblib` model artifacts.
+- `frontend/` - Next.js React frontend styled with Tailwind CSS.
+- `tests/` - 10 automated unit and integration tests covering the ML pipeline and API acceptance criteria.
 
 ---
 
-## 📦 Setup & How to Run the Application
+## Quickstart / How to Run
 
 ### Prerequisites
 - Python 3.10+
-- Node.js v18+ and npm
+- Node.js 18+ and npm
 
 ### 1. Backend Setup
-```powershell
-# 1. Clone repository
-git clone https://github.com/thanishmamilla/healthai.git
-cd healthai
 
-# 2. Create and activate virtual environment
+```bash
+# From the project root, create and activate a virtual environment
 python -m venv venv
 .\venv\Scripts\Activate.ps1    # On Windows PowerShell
-# source venv/bin/activate     # On Linux / macOS
+# source venv/bin/activate     # On macOS/Linux
 
-# 3. Install dependencies
+# Install backend dependencies
 pip install -r requirements.txt
 
-# 4. (Optional) Regenerate dataset and train models
+# Start the API server
+uvicorn app.main:app --reload
+```
+
+The API will be live at `http://127.0.0.1:8000`.  
+Interactive Swagger docs are available at `http://127.0.0.1:8000/docs`.
+
+*(Optional)* If you want to retrain the models from scratch:
+```bash
 python data/generate_data.py
 python ml/train.py
 python ml/train_xgboost.py
-
-# 5. Start the FastAPI server
-uvicorn app.main:app --reload
 ```
-- **Backend API:** `http://127.0.0.1:8000`
-- **Interactive Swagger API Docs:** `http://127.0.0.1:8000/docs`
 
 ### 2. Frontend Setup
+
 Open a second terminal window:
-```powershell
+
+```bash
 cd frontend
 npm install
 npm run dev
 ```
-- **Web Application Portal:** `http://localhost:3000`
+
+The web interface will run at `http://localhost:3000`.
 
 ---
 
-## 🧪 Automated Testing
+## How to Run Tests
 
-We maintain a 100% passing automated test suite covering ML inference, edge cases, and exact brief acceptance criteria:
+Automated tests are written with `pytest` and `httpx`/`TestClient`. They verify both the ML service and the FastAPI endpoints against the acceptance criteria:
 
-```powershell
+```bash
 pytest -v
 ```
 
-### Test Suite Highlights:
-- `test_brief_check_empty_input_validation`: Verifies empty input displays `'Please enter at least one symptom'`.
-- `test_brief_check_unpredictable_scenario`: Verifies gibberish input displays `'Unable to predict conditions at this time'`.
-- `test_brief_check_successful_prediction_display`: Verifies response contains $\ge 3$ conditions with calibrated confidence metrics.
-- `test_brief_check_save_results`: Verifies assessment records can be saved and retrieved from history.
-- `test_clinical_headache_prediction`: Verifies clinical accuracy of differential diagnoses.
+All 10 tests should pass:
+- Empty and whitespace input rejection (`"Please enter at least one symptom"`).
+- Out-of-vocabulary fallback handling (`"Unable to predict conditions at this time"`).
+- Top-3 condition ranking and confidence score calculations.
+- Result saving and retrieval (`/api/save` and `/api/saved-results`).
+- Symptom-to-condition clinical sanity checks (e.g. headache mapping to migraine/tension headache).
 
 ---
 
-## 🧠 Machine Learning & Model Training Process
+## Machine Learning Overview
 
-### 1. Dataset Generation (`data/generate_data.py`)
-To satisfy the brief's requirement of using a mock dataset, we built a reproducible clinical generator mapping 15 distinct health conditions:
-- **Conditions Covered:** *Common Cold, Influenza (Flu), COVID-19, Migraine, Tension Headache, Strep Throat, Allergic Rhinitis, Gastroenteritis, Food Poisoning, GERD, Bronchitis, Asthma Flare, UTI, Hypertension Crisis, Type 2 Diabetes*.
-- **Hallmark Features & Shared Pools:** Realistic clinical overlap (e.g. *fever, cough, fatigue, headache*) across respiratory illnesses to ensure genuine differential diagnosis rather than artificial memorization.
-- **Balanced Test Accuracy:** Achieves **~95.4% accuracy** on unseen test splits.
+### Dataset
+The brief asks for a simple machine learning model trained on a mock dataset. Rather than pulling a rigid tabular Kaggle dataset (which typically expects 130+ binary checkbox columns in medical jargon), I wrote a dataset generator (`data/generate_data.py`) that models natural-language symptom reporting across 15 conditions:
+- *Common Cold, Flu, COVID-19, Migraine, Tension Headache, Strep Throat, Allergic Rhinitis, Gastroenteritis, Food Poisoning, GERD, Bronchitis, Asthma Flare, UTI, Hypertension Crisis, Type 2 Diabetes*.
 
-### 2. Multi-Engine Architecture
-The application supports 3 selectable engines on the UI:
-1. **Standard ML (Logistic Regression):** Fast, interpretable, multi-class baseline with balanced class weighting.
-2. **Advanced ML (XGBoost):** Extreme Gradient Boosted Trees with second-order Taylor gradients and L1/L2 regularization to capture non-linear symptom interactions.
-3. **✨ Hybrid GenAI (XGBoost + Gemini LLM):** Combines XGBoost statistical confidence scores with real-time Google Gemini LLM clinical triage reasoning.
+Each condition has defining hallmark signs as well as overlapping shared symptoms (fever, headache, fatigue, cough). This forces the model to evaluate genuine clinical ambiguity (test accuracy is ~95%, rather than an overfitted 100%).
+
+### Models
+I implemented two models and a hybrid mode:
+1. **Logistic Regression (Baseline):** TF-IDF vectorizer (unigrams + bigrams) paired with a multinomial logistic regression classifier. Fast, interpretable, and produces well-calibrated softmax probabilities.
+2. **XGBoost (Advanced ML):** Extreme Gradient Boosted Trees (`xgboost`) trained on the same TF-IDF features to capture non-linear symptom interactions.
+3. **Hybrid GenAI Mode:** Uses the ML model for the core statistical predictions, and calls Google Gemini (via `google-generativeai`) to generate personalized triage urgency, doctor questions, and home-care advice. If no API key is provided, it falls back to a deterministic rule-based clinical engine so the app never fails.
+
+### Confidence Scores
+The model computes softmax probabilities across all 15 conditions. To make the numbers intuitive for a patient viewing the top 3 results, the service normalizes the top-3 probabilities relative to each other (e.g. 68%, 18%, 14%) while keeping raw probabilities in the payload.
 
 ---
 
-## 📋 Examples of Input and Output
+## Examples of Input and Output
 
-### Example 1: Multi-symptom Respiratory Input
-- **Input:** `"fever, severe body aches, shivering chills"`
+### 1. Common Symptoms (Flu vs. Cold vs. COVID)
+- **Input:** `"fever, severe body aches, shivering chills, dry cough"`
 - **Output:**
-  1. **Influenza (Flu):** `68.3%`
-  2. **COVID-19:** `18.5%`
-  3. **Common Cold:** `13.2%`
+  1. Influenza (Flu) - 68.3%
+  2. COVID-19 - 18.5%
+  3. Common Cold - 13.2%
 
-### Example 2: Neurological / Headache Input
+### 2. Neurological Symptoms (Headache)
 - **Input:** `"severe throbbing headache, visual aura, light sensitivity"`
 - **Output:**
-  1. **Migraine:** `78.4%`
-  2. **Tension Headache:** `14.2%`
-  3. **Influenza (Flu):** `7.4%`
+  1. Migraine - 78.4%
+  2. Tension Headache - 14.2%
+  3. Influenza (Flu) - 7.4%
 
-### Example 3: Unpredictable / Gibberish Scenario
+### 3. Unrecognized / Gibberish Input
 - **Input:** `"asdfghjkl qwertyuiop"`
-- **Output:** `400 Bad Request` $\rightarrow$ `{"detail": "Unable to predict conditions at this time"}`
+- **Output:** `HTTP 400 Bad Request`
+  ```json
+  {"detail": "Unable to predict conditions at this time"}
+  ```
 
-### Example 4: Empty Submission
+### 4. Empty Submission
 - **Input:** `""`
-- **Output:** `400 Bad Request` $\rightarrow$ `{"detail": "Please enter at least one symptom"}`
+- **Output:** `HTTP 400 Bad Request`
+  ```json
+  {"detail": "Please enter at least one symptom"}
+  ```
 
 ---
 
-## 💡 Key Decisions & Trade-Offs
+## Key Decisions and Trade-offs
 
-1. **TF-IDF Text Modeling vs Rigid Tabular Features:**
-   - *Decision:* Used n-gram text vectorization rather than rigid 132-column binary tables.
-   - *Rationale:* Real patients enter unstructured descriptive phrases (*"bad headache and fever"*). A text-based representation seamlessly handles free-text inputs, synonyms, and sub-phrases.
-2. **Relative Normalization for Top-3 Display:**
-   - *Decision:* Scaled top-3 probabilities to sum to 100% relative to each other for UI display while retaining raw softmax scores in the payload.
-   - *Rationale:* Prevents patient confusion when evaluating ambiguous viral presentations across 15 classes.
-3. **Dual-Layer Validation:**
-   - *Decision:* Implemented both client-side React checks and server-side Pydantic validators.
-   - *Rationale:* Guarantees exact error message compliance regardless of whether users interact via the web form, cURL, or third-party API clients.
+1. **Free-text TF-IDF over binary checkbox features:** Real patients express symptoms through descriptive text ("bad throbbing headache on one side"). A TF-IDF n-gram model handles variations, typos, and phrases naturally without forcing users to navigate 100+ checkboxes.
+2. **Deterministic ML for predictions, LLM for explanations:** Using an ML classifier for diagnosis guarantees reproducible confidence scores and prevents the diagnostic hallucinations common when asking raw LLMs for medical probabilities. The LLM is reserved for what it does best: patient communication and triage explanation.
+3. **Dual-layer validation:** Both the React form and the backend Pydantic models validate input. If a user bypasses the UI and curls the API with empty text, the backend still returns the exact error required by the rubric.
+4. **Export options:** Patients rarely know what to do with a raw `.json` file. In addition to saving the record to the backend, the UI includes a formatted `.txt` clinical summary download and a native "Print / Save PDF" option so patients can take a physical sheet to their appointment.
 
 ---
 
-## 🤖 AI Usage Section (Mandatory Disclosure)
+## AI Usage Disclosure
 
-In full compliance with the submission requirements:
+In accordance with the submission guidelines:
 
-- **AI Tools Used:** Google DeepMind Antigravity / Gemini 3.8 Assistant.
-- **Parts of the Work Assisted:**
-  - Initial scaffolding of FastAPI routing, Pydantic validation schemas, and Next.js Tailwind components.
-  - Generating initial symptom word banks for the mock dataset generator.
-- **What Was Manually Verified & Refined:**
-  - **Clinical Accuracy:** Corrected symptom-to-disease mappings to resolve unrealistic overlaps (e.g. removing systemic fever from Tension Headache and eliminating erroneous Diabetes predictions for headaches).
-  - **Combinatoric Optimization:** Refactored sampling loops in `data/generate_data.py` to prevent combinatoric lockups on smaller symptom lists.
-  - **Exact String Alignment:** Handled custom exception handlers in FastAPI to guarantee exact string matches (`"Please enter at least one symptom"` and `"Unable to predict conditions at this time"`).
-  - **Automated Testing:** Designed, ran, and verified all 10 unit and API integration test cases with Pytest.
-  - **Secret Sanitization:** Verified zero API keys or secrets are committed to Git history.
+- **AI Tools Used:** Google DeepMind Antigravity / Gemini 3.8.
+- **Where AI was used:**
+  - Generating initial project boilerplate (FastAPI routing, base Pydantic models, initial Next.js layout).
+  - Drafting initial symptom vocabulary lists for the mock data generator.
+- **What I manually verified and changed:**
+  - **Clinical corrections:** Fixed unrealistic symptom overlaps in the generator (e.g., removing systemic fever from tension headache and eliminating incorrect diabetes predictions for headaches).
+  - **Data generator fix:** Resolved an infinite loop in the combination sampling logic where small symptom sets couldn't satisfy a strict uniqueness constraint.
+  - **Rubric compliance:** Implemented custom exception handlers in FastAPI to guarantee exact string matches (`"Please enter at least one symptom"` and `"Unable to predict conditions at this time"`).
+  - **Added XGBoost & Multi-model switcher:** Integrated XGBoost alongside the baseline and wired the toggle into the frontend.
+  - **Tests:** Authored and verified all 10 unit and API integration tests in `pytest`.
+  - **Security:** Verified zero secrets or API keys are committed to Git history.
